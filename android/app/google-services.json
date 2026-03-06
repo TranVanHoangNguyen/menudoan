@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874486772510",
+    "project_id": "menudoan-4c233",
+    "storage_bucket": "menudoan-4c233.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874486772510:android:164f316df7a843098c4f0f",
+        "android_client_info": {
+          "package_name": "com.example.th3_menu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApvcMSC2I-ZYfNYrdO7EHPhv6tRs5MIEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
